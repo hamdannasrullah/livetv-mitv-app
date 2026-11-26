@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Channel placeholder icon -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#374151"
+        android:pathData="M4,8 C4,5.8 5.8,4 8,4 L40,4 C42.2,4 44,5.8 44,8 L44,34 C44,36.2 42.2,38 40,38 L8,38 C5.8,38 4,36.2 4,34 Z"/>
+    <path
+        android:fillColor="#6B7280"
+        android:pathData="M18,14 L30,14 C31.1,14 32,14.9 32,16 L32,30 C32,31.1 31.1,32 30,32 L18,32 C16.9,32 16,31.1 16,30 L16,16 C16,14.9 16.9,14 18,14 Z"/>
+    <path
+        android:fillColor="#9CA3AF"
+        android:pathData="M21,19 L27,23 L21,27 Z"/>
+</vector>

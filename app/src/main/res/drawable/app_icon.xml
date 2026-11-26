@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- App icon for Android TV launcher -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#0D1117"
+        android:pathData="M0,0 L108,0 L108,108 L0,108 Z"/>
+    <path
+        android:fillColor="#DC2626"
+        android:pathData="M20,24 C20,20.7 22.7,18 26,18 L82,18 C85.3,18 88,20.7 88,24 L88,72 C88,75.3 85.3,78 82,78 L62,78 L62,84 L70,84 C71.1,84 72,84.9 72,86 C72,87.1 71.1,88 70,88 L38,88 C36.9,88 36,87.1 36,86 C36,84.9 36.9,84 38,84 L46,84 L46,78 L26,78 C22.7,78 20,75.3 20,72 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M42,36 L66,50 L42,64 Z"/>
+</vector>

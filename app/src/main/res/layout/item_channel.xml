@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/card_channel"
+    android:layout_width="match_parent"
+    android:layout_height="110dp"
+    android:layout_margin="4dp"
+    android:background="@drawable/bg_channel_card"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="@drawable/selector_card_focus">
+
+    <!-- Channel Logo -->
+    <ImageView
+        android:id="@+id/iv_channel_logo"
+        android:layout_width="match_parent"
+        android:layout_height="70dp"
+        android:layout_gravity="top|center_horizontal"
+        android:layout_marginTop="10dp"
+        android:contentDescription="Channel logo"
+        android:padding="6dp"
+        android:scaleType="centerInside" />
+
+    <!-- Channel Name -->
+    <TextView
+        android:id="@+id/tv_channel_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:ellipsize="end"
+        android:gravity="center"
+        android:maxLines="2"
+        android:padding="4dp"
+        android:text="Channel Name"
+        android:textColor="@color/text_primary"
+        android:textSize="10sp" />
+</FrameLayout>

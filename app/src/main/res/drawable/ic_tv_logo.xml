@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- TV / Play icon for app logo -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp"
+    android:height="48dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#DC2626"
+        android:pathData="M4,8 C4,5.8 5.8,4 8,4 L40,4 C42.2,4 44,5.8 44,8 L44,34 C44,36.2 42.2,38 40,38 L28,38 L28,42 L32,42 C33.1,42 34,42.9 34,44 C34,45.1 33.1,46 32,46 L16,46 C14.9,46 14,45.1 14,44 C14,42.9 14.9,42 16,42 L20,42 L20,38 L8,38 C5.8,38 4,36.2 4,34 Z"/>
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,15 L32,22 L20,29 Z"/>
+</vector>
